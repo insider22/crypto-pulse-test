@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T16:44:08Z",
-  "expires_at": "2026-12-09T18:43:32Z",
+  "generated_at": "2026-12-10T06:52:55Z",
+  "expires_at": "2026-12-10T08:52:09Z",
   "currency": "USD",
   "source": {
     "name": "CoinGecko",
@@ -13,40 +13,29 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price_usd": 50700.0,
-      "change_24h_pct": 9.316920186670592,
-      "source_updated_at": "2026-12-09T16:43:50Z",
-      "alert": "up"
+      "price_usd": 48723.0,
+      "change_24h_pct": 2.3558444383416832,
+      "source_updated_at": "2026-12-10T06:52:09Z",
+      "alert": null
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price_usd": 1511.85,
-      "change_24h_pct": 7.029475695355458,
-      "source_updated_at": "2026-12-09T16:43:50Z",
-      "alert": "up"
+      "price_usd": 1485.15,
+      "change_24h_pct": 4.805944030664078,
+      "source_updated_at": "2026-12-10T06:52:15Z",
+      "alert": null
     },
     {
       "id": "the-open-network",
       "symbol": "TON",
       "name": "Toncoin",
-      "price_usd": 0.78637,
-      "change_24h_pct": 2.72195443884289,
-      "source_updated_at": "2026-12-09T16:43:32Z",
+      "price_usd": 0.766836,
+      "change_24h_pct": 2.5616067208872018,
+      "source_updated_at": "2026-12-10T06:52:15Z",
       "alert": null
     }
   ],
-  "alerts": [
-    {
-      "symbol": "BTC",
-      "direction": "up",
-      "change_24h_pct": 9.316920186670592
-    },
-    {
-      "symbol": "ETH",
-      "direction": "up",
-      "change_24h_pct": 7.029475695355458
-    }
-  ]
+  "alerts": []
 }
